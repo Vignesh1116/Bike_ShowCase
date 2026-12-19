@@ -1,12 +1,12 @@
-# KTM Bikeville — Coimbatore Showroom
+# KTM Apex — Coimbatore Showroom
 
-A one-page, scroll-driven 3D motorcycle showroom website for **KTM Bikeville (Avinashi Road, Coimbatore)**, built with Next.js (App Router), React, plain CSS, GSAP, Lenis, and direct Three.js with custom GLSL shaders.
+A one-page, scroll-driven 3D motorcycle showroom website for **KTM Apex (Avinashi Road, Coimbatore)**, built with Next.js (App Router), React, plain CSS, GSAP, Lenis, and direct Three.js with custom GLSL shaders.
 
 Inspired by the design and specifications in [alagappan567/ktm-bikeville-showcase](https://github.com/alagappan567/ktm-bikeville-showcase).
 
 ## Features
 
-- **Preloader & Floating Header**: Animated KTM Bikeville intro, floating pill navigation with sliding active/hover pills, scroll progress line, Bikes dropdown panel, cart badge, and mobile navigation sheet.
+- **Preloader & Floating Header**: Animated KTM Apex intro, floating pill navigation with sliding active/hover pills, scroll progress line, Bikes dropdown panel, cart badge, and mobile navigation sheet.
 - **Showroom Walk-in Hero**: 4-screen scroll-driven transition from the night exterior into the showroom interior with four narrative messages and animated odometer stats.
 - **3D Showroom & Configurator (`three.js` + GLSL)**:
   - Five KTM motorcycles (`RC 390`, `390 Enduro R`, `350 EXC-F`, `1390 Super Duke R`, `1290 Super Adventure S`) ride in and park on illuminated slots.
@@ -23,7 +23,7 @@ Inspired by the design and specifications in [alagappan567/ktm-bikeville-showcas
 
 ## Showroom & Socials
 
-**KTM Bikeville — Avinashi Road**  
+**KTM Apex — Avinashi Road**  
 500, Avinashi Road, Nava India  
 Peelamedu, Coimbatore, TN 641004  
 

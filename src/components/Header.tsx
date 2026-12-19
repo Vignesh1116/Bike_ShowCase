@@ -158,10 +158,10 @@ export function Header() {
             href="#home"
             className="hdr-brand"
             onClick={(e) => handleNavClick('home', e)}
-            aria-label="KTM Bikeville home"
+            aria-label="KTM Apex home"
           >
             <span className="hdr-brand__ktm">KTM</span>
-            <span className="hdr-brand__name">Bikeville</span>
+            <span className="hdr-brand__name">Apex</span>
           </a>
 
           <nav ref={navRef} className="hdr-nav" aria-label="Main navigation">
@@ -278,7 +278,7 @@ export function Header() {
             <div className="hdr-brand">
               <span className="hdr-brand__ktm">KTM</span>
               <span className="hdr-brand__name" style={{ color: 'var(--white)' }}>
-                Bikeville
+                Apex
               </span>
             </div>
             <button

@@ -49,7 +49,7 @@ export function Preloader() {
       <div className="preloader__inner">
         <div className="preloader__mark">
           <span className="preloader__ktm">KTM</span>
-          <span className="preloader__word">Bikeville</span>
+          <span className="preloader__word">Apex</span>
         </div>
         <div className="preloader__bar">
           <div className="preloader__fill" />

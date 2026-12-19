@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'KTM Bikeville — Ready to Race | Coimbatore Showroom',
+  title: 'KTM Apex — Ready to Race | Coimbatore Showroom',
   description:
-    'Walk into KTM Bikeville, Coimbatore. Explore five iconic motorcycles, configure finishes and lighting in 3D, stroll the riders gallery, and book a test ride.',
+    'Walk into KTM Apex, Coimbatore. Explore five iconic motorcycles, configure finishes and lighting in 3D, stroll the riders gallery, and book a test ride.',
 };
 
 export const viewport: Viewport = {

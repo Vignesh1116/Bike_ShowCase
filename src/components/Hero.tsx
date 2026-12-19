@@ -89,20 +89,20 @@ export function Hero() {
   }, []);
 
   return (
-    <section id="home" ref={trackRef} className="hero-track" aria-label="KTM Bikeville Showroom Walk">
+    <section id="home" ref={trackRef} className="hero-track" aria-label="KTM Apex Showroom Walk">
       <div className="hero-pin">
         <div className="hero-stage">
           <img
             ref={intImgRef}
             src="/images/hero-interior.jpg"
-            alt="Inside KTM Bikeville showroom"
+            alt="Inside KTM Apex showroom"
             className="hero-img"
             style={{ opacity: 0 }}
           />
           <img
             ref={extImgRef}
             src="/images/hero-showroom.jpg"
-            alt="KTM Bikeville flagship showroom at night"
+            alt="KTM Apex flagship showroom at night"
             className="hero-img"
             fetchPriority="high"
           />

@@ -101,7 +101,7 @@ export function Footer() {
           <div className="ftr-col">
             <h4>Showroom</h4>
             <p>
-              KTM Bikeville — Avinashi Road
+              KTM Apex — Avinashi Road
               <br />
               500, Avinashi Road, Nava India
               <br />
@@ -120,8 +120,8 @@ export function Footer() {
 
           <div className="ftr-col">
             <h4>Say hello</h4>
-            <a href="mailto:hello@ktmbikeville.com" className="ftr-email">
-              hello@ktmbikeville.com
+            <a href="mailto:hello@ktmapex.com" className="ftr-email">
+              hello@ktmapex.com
             </a>
             <div className="ftr-socials">
               <a
@@ -179,7 +179,7 @@ export function Footer() {
         </div>
 
         <div className="ftr-bottom">
-          <span>© 2026 KTM Bikeville Coimbatore. Ready to Race.</span>
+          <span>© 2026 KTM Apex Coimbatore. Ready to Race.</span>
           <button
             type="button"
             className="ftr-top-btn"

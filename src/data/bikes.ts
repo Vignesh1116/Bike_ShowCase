@@ -273,7 +273,7 @@ export const HERO_MESSAGES: HeroMessage[] = [
   {
     range: [0, 0.16],
     align: 'center',
-    kicker: 'KTM Bikeville',
+    kicker: 'KTM Apex',
     headline: 'Ready to Race',
     body: 'Scroll to begin the ride.',
   },
@@ -416,7 +416,7 @@ export const REELS: ReelItem[] = [
     duration: '0:14',
     title: 'Upside down burnout',
     location: 'Workshop yard',
-    story: 'Full smoke and pure dirt-bike balance out back of the Bikeville paddock.',
+    story: 'Full smoke and pure dirt-bike balance out back of the KTM Apex paddock.',
     image: '/images/reel-superman.jpg',
     bikeId: '390-enduro-r',
     matchLabel: 'Closest match',

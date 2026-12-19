@@ -503,7 +503,7 @@ export function RidersGallery() {
 
         <div className={`gallery-trust-card ${atEnd ? 'is-open' : ''}`}>
           <p>
-            From your first test ride to years of after-sales service, Bikeville stands behind
+            From your first test ride to years of after-sales service, KTM Apex stands behind
             every KTM we sell, with a dealership network you can rely on.
           </p>
           <div className="gallery-trust-card__rating">
